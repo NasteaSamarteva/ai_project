@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Exam Ticket System
 
 A simple Java console application that saves student first name, last name, and a random exam ticket number to an Excel file (`students.xlsx`).
@@ -46,3 +47,6 @@ java -jar target\exam-ticket-system-1.0.0-jar-with-dependencies.jar
 
 - The Excel file is created automatically if it does not exist.
 - Existing student records are preserved and new entries are appended.
+=======
+# ai_project
+>>>>>>> 0ce8ee0c17b4256a869caf36cf4fe6021e3a2536
